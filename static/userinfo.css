@@ -1,0 +1,21 @@
+h1 {
+    color: rgb(255, 255, 255);
+}
+button {
+    background-color: #00E5FF;
+    padding: 20px;
+    color: #f1f6f7;
+    font-size: 20px;
+
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 0 5px #00E5FF;
+}
+button:hover{
+box-shadow: 0 0 15px #00E5FF;
+transform: scale(1.05);
+}
+
+body {
+    background-color: #080B14;
+}
